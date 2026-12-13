@@ -1,0 +1,5 @@
+# Python önbellek ve sanal ortam klasörleri
+__pycache__/
+*.pyc
+venv/
+.venv/

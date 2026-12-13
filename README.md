@@ -28,10 +28,9 @@ El fotoğrafını ya da kamera görüntüsünü işleyip avuç içindeki çizgi 
 ### Dosyalar
 | Dosya | Açıklama |
 |---|---|
-| `el_analiz_tkinter_v2.py` | Tkinter arayüzlü son sürüm |
-| `ENFA PROJE 2. HALİ.py` | PyQt5 arayüzlü sürüm |
-| `ENFA EL ANALİZİ 1. HALİ.py` | İlk PyQt5 sürümü |
-| `tempCodeRunnerFile.py` | VS Code'un geçici dosyası, kullanılmaz |
+| `el_analiz_tkinter.py` | Tkinter arayüzlü son sürüm |
+| `el_analiz_pyqt5_v2.py` | PyQt5 arayüzlü sürüm |
+| `el_analiz_pyqt5_v1.py` | İlk PyQt5 sürümü |
 
 ### Kullanılan teknolojiler
 - **Python 3**
@@ -43,8 +42,8 @@ Veritabanı kullanmaz. Sonuçlar ekranda gösterilir.
 
 ### Kurulum
 ```bash
-pip install opencv-python numpy pillow pyqt5
-python el_analiz_tkinter_v2.py
+pip install -r requirements.txt
+python el_analiz_tkinter.py
 ```
 
 ### Kendinize uyarlama
@@ -73,8 +72,8 @@ Python 3, OpenCV, NumPy, PyQt5, Tkinter, Pillow. No database.
 
 ### Getting started
 ```bash
-pip install opencv-python numpy pillow pyqt5
-python el_analiz_tkinter_v2.py
+pip install -r requirements.txt
+python el_analiz_tkinter.py
 ```
 
 ### Customizing
